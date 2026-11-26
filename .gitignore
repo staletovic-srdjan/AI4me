@@ -1,0 +1,9 @@
+.DS_Store
+*.mp4
+*.mov
+*.m4a
+*.wav
+transcript/
+edit/
+downloads/
+.env

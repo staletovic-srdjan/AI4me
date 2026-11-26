@@ -1,0 +1,128 @@
+{
+  "name": "claude-video-editing",
+  "description": "Curated video editing and motion graphics plugins for Claude Code, plus a video-director plugin that routes each job to the right tool.",
+  "owner": {
+    "name": "Srdjan Staletovic",
+    "url": "https://github.com/staletovic-srdjan"
+  },
+  "plugins": [
+    {
+      "name": "video-director",
+      "source": "./plugins/video-director",
+      "description": "Start here. Routes any video request to the right installed tool, runs a probe-first / verify-last workflow, transcribes with Whisper (Serbian output converted to Latin script), downloads with yt-dlp, and applies EU-funded project delivery rules.",
+      "category": "video"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kajisho5/ffmpeg-skill.git",
+        "path": "ffmpeg-skill",
+        "ref": "plugin"
+      },
+      "description": "Core editing engine. 42 local FFmpeg tools: cut, join, reframe, speed, captions, overlays, silence removal, loudness, platform exports and checks. No cloud, no API keys.",
+      "homepage": "https://github.com/kajisho5/ffmpeg-skill",
+      "license": "MIT",
+      "category": "video"
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      },
+      "description": "HeyGen HyperFrames. Write HTML, render MP4: compositions, captions, overlays, motion, slideshows, Figma and Remotion ports.",
+      "homepage": "https://hyperframes.heygen.com",
+      "license": "Apache-2.0",
+      "category": "video"
+    },
+    {
+      "name": "shorts",
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-shorts"
+      },
+      "description": "Long video to vertical Shorts, Reels and TikToks with AI segment scoring and Remotion animated captions. Needs its setup.sh run once (setup/install-mac.sh --shorts).",
+      "homepage": "https://github.com/AgriciDaniel/claude-shorts",
+      "license": "MIT",
+      "category": "video"
+    },
+    {
+      "name": "threejs-skills",
+      "source": {
+        "source": "github",
+        "repo": "CloudAI-X/threejs-skills"
+      },
+      "description": "13 current Three.js skills (fundamentals, animation, shaders, lighting, post-processing and more) for 3D scenes and animated sequences.",
+      "homepage": "https://github.com/CloudAI-X/threejs-skills",
+      "license": "MIT",
+      "category": "motion"
+    },
+    {
+      "name": "tiktok-video-skills",
+      "source": {
+        "source": "github",
+        "repo": "iart-ai/tiktok-video-skills"
+      },
+      "description": "iart.ai Motion Skills: short-form video, caption animation, lower thirds, countdowns for TikTok, Reels and Shorts.",
+      "homepage": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT",
+      "category": "motion"
+    },
+    {
+      "name": "explainer-video-skills",
+      "source": {
+        "source": "github",
+        "repo": "iart-ai/explainer-video-skills"
+      },
+      "description": "iart.ai Motion Skills: explainer, whiteboard, diagram, isometric and wrapped-style videos.",
+      "homepage": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT",
+      "category": "motion"
+    },
+    {
+      "name": "kinetic-typography-skills",
+      "source": {
+        "source": "github",
+        "repo": "iart-ai/kinetic-typography-skills"
+      },
+      "description": "iart.ai Motion Skills: kinetic typography and animated text.",
+      "homepage": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT",
+      "category": "motion"
+    },
+    {
+      "name": "lower-thirds-skills",
+      "source": {
+        "source": "github",
+        "repo": "iart-ai/lower-thirds-skills"
+      },
+      "description": "iart.ai Motion Skills: transparent lower thirds (name and title bars) for Premiere, Resolve and OBS.",
+      "homepage": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT",
+      "category": "motion"
+    },
+    {
+      "name": "b-roll-skills",
+      "source": {
+        "source": "github",
+        "repo": "iart-ai/b-roll-skills"
+      },
+      "description": "iart.ai Motion Skills: motion-graphic b-roll for talking-head videos, drawn from what is said.",
+      "homepage": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT",
+      "category": "motion"
+    },
+    {
+      "name": "youtube-video-skills",
+      "source": {
+        "source": "github",
+        "repo": "iart-ai/youtube-video-skills"
+      },
+      "description": "iart.ai Motion Skills: YouTube intros and outros, audiograms for podcasts.",
+      "homepage": "https://github.com/iart-ai/motion-skills",
+      "license": "MIT",
+      "category": "motion"
+    }
+  ]
+}
