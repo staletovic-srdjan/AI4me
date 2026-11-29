@@ -28,8 +28,8 @@
     {
       "name": "hyperframes",
       "source": {
-        "source": "github",
-        "repo": "heygen-com/hyperframes"
+        "source": "url",
+        "url": "https://github.com/heygen-com/hyperframes.git"
       },
       "description": "HeyGen HyperFrames. Write HTML, render MP4: compositions, captions, overlays, motion, slideshows, Figma and Remotion ports.",
       "homepage": "https://hyperframes.heygen.com",
@@ -39,8 +39,8 @@
     {
       "name": "shorts",
       "source": {
-        "source": "github",
-        "repo": "AgriciDaniel/claude-shorts"
+        "source": "url",
+        "url": "https://github.com/AgriciDaniel/claude-shorts.git"
       },
       "description": "Long video to vertical Shorts, Reels and TikToks with AI segment scoring and Remotion animated captions. Needs its setup.sh run once (setup/install-mac.sh --shorts).",
       "homepage": "https://github.com/AgriciDaniel/claude-shorts",
@@ -50,8 +50,8 @@
     {
       "name": "threejs-skills",
       "source": {
-        "source": "github",
-        "repo": "CloudAI-X/threejs-skills"
+        "source": "url",
+        "url": "https://github.com/CloudAI-X/threejs-skills.git"
       },
       "description": "13 current Three.js skills (fundamentals, animation, shaders, lighting, post-processing and more) for 3D scenes and animated sequences.",
       "homepage": "https://github.com/CloudAI-X/threejs-skills",
@@ -61,8 +61,8 @@
     {
       "name": "tiktok-video-skills",
       "source": {
-        "source": "github",
-        "repo": "iart-ai/tiktok-video-skills"
+        "source": "url",
+        "url": "https://github.com/iart-ai/tiktok-video-skills.git"
       },
       "description": "iart.ai Motion Skills: short-form video, caption animation, lower thirds, countdowns for TikTok, Reels and Shorts.",
       "homepage": "https://github.com/iart-ai/motion-skills",
@@ -72,8 +72,8 @@
     {
       "name": "explainer-video-skills",
       "source": {
-        "source": "github",
-        "repo": "iart-ai/explainer-video-skills"
+        "source": "url",
+        "url": "https://github.com/iart-ai/explainer-video-skills.git"
       },
       "description": "iart.ai Motion Skills: explainer, whiteboard, diagram, isometric and wrapped-style videos.",
       "homepage": "https://github.com/iart-ai/motion-skills",
@@ -83,8 +83,8 @@
     {
       "name": "kinetic-typography-skills",
       "source": {
-        "source": "github",
-        "repo": "iart-ai/kinetic-typography-skills"
+        "source": "url",
+        "url": "https://github.com/iart-ai/kinetic-typography-skills.git"
       },
       "description": "iart.ai Motion Skills: kinetic typography and animated text.",
       "homepage": "https://github.com/iart-ai/motion-skills",
@@ -94,8 +94,8 @@
     {
       "name": "lower-thirds-skills",
       "source": {
-        "source": "github",
-        "repo": "iart-ai/lower-thirds-skills"
+        "source": "url",
+        "url": "https://github.com/iart-ai/lower-thirds-skills.git"
       },
       "description": "iart.ai Motion Skills: transparent lower thirds (name and title bars) for Premiere, Resolve and OBS.",
       "homepage": "https://github.com/iart-ai/motion-skills",
@@ -105,8 +105,8 @@
     {
       "name": "b-roll-skills",
       "source": {
-        "source": "github",
-        "repo": "iart-ai/b-roll-skills"
+        "source": "url",
+        "url": "https://github.com/iart-ai/b-roll-skills.git"
       },
       "description": "iart.ai Motion Skills: motion-graphic b-roll for talking-head videos, drawn from what is said.",
       "homepage": "https://github.com/iart-ai/motion-skills",
@@ -116,8 +116,8 @@
     {
       "name": "youtube-video-skills",
       "source": {
-        "source": "github",
-        "repo": "iart-ai/youtube-video-skills"
+        "source": "url",
+        "url": "https://github.com/iart-ai/youtube-video-skills.git"
       },
       "description": "iart.ai Motion Skills: YouTube intros and outros, audiograms for podcasts.",
       "homepage": "https://github.com/iart-ai/motion-skills",

@@ -21,7 +21,10 @@ echo
 echo "Claude Code plugins (from this marketplace)"
 if command -v claude >/dev/null; then
   LIST="$(claude plugin list 2>/dev/null || true)"
-  for p in video-director ffmpeg-skill hyperframes shorts threejs-skills tiktok-video-skills explainer-video-skills kinetic-typography-skills lower-thirds-skills b-roll-skills youtube-video-skills; do
+  for p in video-director ffmpeg-skill hyperframes; do
+    if grep -q "$p@claude-video-editing" <<<"$LIST"; then ok "$p" "installed"; else miss "$p" "claude plugin install $p@claude-video-editing"; fi
+  done
+  for p in shorts threejs-skills tiktok-video-skills explainer-video-skills kinetic-typography-skills lower-thirds-skills b-roll-skills youtube-video-skills; do
     if grep -q "$p@claude-video-editing" <<<"$LIST"; then ok "$p" "installed"; else opt "$p" "claude plugin install $p@claude-video-editing"; fi
   done
 else
@@ -34,4 +37,4 @@ if [ -f "$HOME/.claude/skills/ghost-editor/SKILL.md" ]; then ok ghost-editor "~/
 if [ -d "$HOME/.shorts-skill" ] || [ -d "$HOME/.video-skill" ]; then ok "shorts runtime" "python venv present"; else opt "shorts runtime" "setup/install-mac.sh --shorts   (only if you use the shorts plugin)"; fi
 
 echo
-if [ "$MISSING" -eq 0 ]; then echo "0 missing."; else echo "$MISSING missing. Run setup/install-mac.sh"; fi
+if [ "$MISSING" -eq 0 ]; then echo "0 missing. Ready to edit."; else echo "$MISSING missing. Run the commands shown above, or setup/install-mac.sh"; fi

@@ -2,7 +2,7 @@
   "name": "video-director",
   "displayName": "Video Director",
   "description": "Routes any video request to the right installed tool (FFmpeg Skill, HyperFrames, Shorts, Ghost Editor, Motion Skills, Three.js), runs a probe-first / verify-last workflow, transcribes with Whisper (Serbian converted to Latin script), downloads with yt-dlp, and applies EU-funded project delivery rules.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Srdjan Staletovic",
     "url": "https://github.com/staletovic-srdjan"
